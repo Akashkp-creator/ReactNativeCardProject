@@ -1,11 +1,8 @@
-import { Text, View, StyleSheet } from "react-native";
+import { StyleSheet } from "react-native";
+import ProfileGallery from "../../components/profile-gallery";
 
 export default function Index() {
-  return (
-    <View style={styles.container}>
-      <Text>Edit src/app/index.tsx to edit this screen.</Text>
-    </View>
-  );
+  return <ProfileGallery />;
 }
 
 const styles = StyleSheet.create({
